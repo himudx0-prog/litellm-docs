@@ -35,7 +35,8 @@
     "test:endpoints": "node --test scripts/endpoints-data.test.cjs",
     "check:endpoints": "node scripts/check-endpoints-upstream.mjs",
     "sync:lens": "node scripts/sync-lens-docs.mjs",
-    "test:lens": "node --test scripts/sync-lens-docs.test.mjs"
+    "test:lens": "node --test scripts/sync-lens-docs.test.mjs",
+    "bench": "node bench/search.bench.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
@@ -75,12 +76,14 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
+    "@codspeed/tinybench-plugin": "6.1.1",
     "@docusaurus/module-type-aliases": "3.8.1",
     "@types/semver": "7.8.0",
     "dotenv": "16.6.1",
     "remark-gfm": "4.0.1",
     "remark-parse": "11.0.0",
     "remark-stringify": "11.0.0",
+    "tinybench": "6.2.5",
     "typescript": "7.0.2",
     "unified": "11.0.5",
     "unist-util-visit": "5.0.0"
